@@ -1,0 +1,9 @@
+{
+  "appId": "com.stockterminal.app",
+  "appName": "StockTerminal",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true,
+    "androidScheme": "https"
+  }
+}

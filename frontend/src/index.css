@@ -1,0 +1,31 @@
+/* 
+  index.css — Minimal global resets.
+  All terminal styling lives in styles/terminal.css.
+  Fonts are loaded via <link> tags in index.html (non-blocking).
+*/
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #03070b;
+  color: #e0e6ed;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}

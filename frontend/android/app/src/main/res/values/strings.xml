@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">StockTerminal</string>
+    <string name="title_activity_main">StockTerminal</string>
+    <string name="package_name">com.stockterminal.app</string>
+    <string name="custom_url_scheme">com.stockterminal.app</string>
+</resources>

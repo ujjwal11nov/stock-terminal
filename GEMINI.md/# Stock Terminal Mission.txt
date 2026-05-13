@@ -1,0 +1,10 @@
+# Stock Terminal Mission
+Build a top-tier stock market dashboard with real-time data and AI chat.
+
+## Tech Stack
+- Backend: FastAPI, Redis, Python
+- Frontend: React (Vite), Tailwind CSS, Framer Motion
+- AI: Gemini 1.5 Pro / Claude 3.5 Sonnet
+
+## Current Status
+Core backend modules and a dashboard prototype are ready.
